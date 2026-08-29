@@ -1,0 +1,19 @@
+#:schema https://raw.githubusercontent.com/Nico-Mayer/themectl/main/schemas/theme.schema.json
+
+[defaults]
+appearance = "dark"
+
+[defaults.zed]
+extensions = [
+  "github.com/albertsko/zed-everforest",
+]
+
+[defaults.vscode]
+extensions = ["sainnhe.everforest"]
+
+[variants.dark-hard]
+ghostty = { theme = "Everforest Dark Hard" }
+helix = { theme = "everforest_dark" }
+zed = { theme = "Everforest Dark Hard (material)" }
+vscode = { theme = "Everforest Dark" }
+windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Everforest%20Dark%20Hard.json" }
