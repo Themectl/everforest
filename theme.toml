@@ -6,6 +6,9 @@ appearance = "dark"
 [defaults.zed]
 source = "https://raw.githubusercontent.com/albertsko/zed-everforest/v0.2.1/themes/everforest-material.json"
 
+[defaults.yazi]
+source = "yazi-flavor.toml"
+
 [defaults.vscode]
 extensions = ["sainnhe.everforest"]
 
