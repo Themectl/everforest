@@ -17,3 +17,26 @@ helix = { theme = "everforest_dark" }
 zed = { theme = "Everforest Dark Hard (material)" }
 vscode = { theme = "Everforest Dark" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Everforest%20Dark%20Hard.json" }
+
+[variants.dark-hard.palette]
+background = "#1e2326"
+foreground = "#d3c6aa"
+accent = "#a7c080"
+cursor = "#e69875"
+selection = "#4c3743"
+black = "#7a8478"
+red = "#e67e80"
+green = "#a7c080"
+yellow = "#dbbc7f"
+blue = "#7fbbb3"
+magenta = "#d699b6"
+cyan = "#83c092"
+white = "#f2efdf"
+bright_black = "#a6b0a0"
+bright_red = "#f85552"
+bright_green = "#8da101"
+bright_yellow = "#dfa000"
+bright_blue = "#3a94c5"
+bright_magenta = "#df69ba"
+bright_cyan = "#35a77c"
+bright_white = "#fffbef"
