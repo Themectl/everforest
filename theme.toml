@@ -4,9 +4,7 @@
 appearance = "dark"
 
 [defaults.zed]
-extensions = [
-  "github.com/albertsko/zed-everforest",
-]
+source = "https://raw.githubusercontent.com/albertsko/zed-everforest/v0.2.1/themes/everforest-material.json"
 
 [defaults.vscode]
 extensions = ["sainnhe.everforest"]
