@@ -21,7 +21,7 @@ Only the hard dark variant is ported so far.
 | ghostty, helix, vscode | theme name only |
 | zed | [albertsko/zed-everforest](https://github.com/albertsko/zed-everforest) |
 | eza, yazi, rio | bundled |
-| windows-terminal | scheme from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes), tab and title bar colors bundled |
+| windows-terminal | scheme from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) |
 
 VS Code uses `sainnhe.everforest`, which picks hard, medium or soft through its
 own `everforest.darkContrast` setting. themectl only sets the theme name.
