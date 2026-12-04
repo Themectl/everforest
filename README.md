@@ -1,6 +1,6 @@
 # Everforest
 
-A [themectl](https://github.com/Nico-Mayer/themectl) theme family.
+A [themectl](https://github.com/Nico-Mayer/themectl) theme.
 
 ```bash
 themectl install https://github.com/themectl/everforest
@@ -18,13 +18,7 @@ Only the hard dark variant is ported so far.
 
 | integration | source |
 | --- | --- |
-| ghostty, helix, vscode | theme name only |
+| ghostty, helix | theme name only |
 | zed | [albertsko/zed-everforest](https://github.com/albertsko/zed-everforest) |
-| eza, yazi, rio | bundled |
+| yazi | bundled |
 | windows-terminal | scheme from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) |
-
-VS Code uses `sainnhe.everforest`, which picks hard, medium or soft through its
-own `everforest.darkContrast` setting. themectl only sets the theme name.
-
-`delta.gitconfig` is not a themectl integration. It ships here so a git config
-can include `~/.config/themectl/current/delta.gitconfig`.

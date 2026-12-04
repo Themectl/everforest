@@ -12,10 +12,6 @@ theme = "Everforest Dark Hard (material)"
 [yazi]
 source = "yazi-flavor.toml"
 
-[vscode]
-extensions = ["sainnhe.everforest"]
-theme = "Everforest Dark"
-
 [palette]
 background = "#1e2326"
 foreground = "#d3c6aa"
