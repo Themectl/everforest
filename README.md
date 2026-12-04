@@ -10,7 +10,7 @@ themectl install https://github.com/themectl/everforest
 
 | variant | appearance |
 | --- | --- |
-| `everforest/dark-hard` | dark |
+| `everforest` | dark |
 
 Only the hard dark variant is ported so far.
 
